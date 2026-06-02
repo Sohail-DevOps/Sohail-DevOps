@@ -34,8 +34,7 @@
 4. [Infrastructure with GitLab, AWS, and Terraform](https://www.linkedin.com/posts/sohailabbasdevops_%E2%84%8D%F0%9D%95%96%F0%9D%95%9D%F0%9D%95%9D%F0%9D%95%A0-%F0%9D%95%83%F0%9D%95%9A%F0%9D%95%9F%F0%9D%95%9C%F0%9D%95%96%F0%9D%95%95%F0%9D%95%80%F0%9D%95%9F-%F0%9D%94%BD%F0%9D%95%92%F0%9D%95%9E%F0%9D%95%9A%F0%9D%95%9D%F0%9D%95%AA-activity-7235380753390305282-T5Yj)  
 5. [Django App Deployment on Azure App Service](https://www.linkedin.com/posts/sohailabbasdevops_%E2%84%8D%F0%9D%95%96%F0%9D%95%9D%F0%9D%95%9D%F0%9D%95%A0-%F0%9D%95%83%F0%9D%95%9A%F0%9D%95%9F%F0%9D%95%9C%F0%9D%95%96%F0%9D%95%95%F0%9D%95%80%F0%9D%95%9F-%F0%9D%94%BD%F0%9D%95%92%F0%9D%95%9E%F0%9D%95%9A%F0%9D%95%9D%F0%9D%95%AA-activity-7236753416343977984-7fX3)
 6. [Kubernetes HA Cluster Setup with HAProxy Load Balancer on AWS ](https://www.linkedin.com/posts/sohailabbasdevops_aws-devops-k8s-activity-7286767199225024515-k6uU?utm_source=share&utm_medium=member_desktop)
-7. [ "Building a Multi-Container Application with Docker, Nginx, Flask, and Redis"] (https://www.linkedin.com/posts/sohailabbasdevops_docker-devops-containerization-activity-7467658499381137408-EqTx?utm_source=share&utm_medium=member_desktop&rcm=ACoAABTdqKIBCOEeNPyQiB2Kih3e9bParJl8fJg)
-
+7. [Building a Multi-Container Application with Docker, Nginx, Flask, and Redis](https://www.linkedin.com/posts/sohailabbasdevops_docker-devops-containerization-activity-7467658499381137408-EqTx?utm_source=share&utm_medium=member_desktop&rcm=ACoAABTdqKIBCOEeNPyQiB2Kih3e9bParJl8fJg)
 ---
 
 ## 🏅 Cloud Certifications
