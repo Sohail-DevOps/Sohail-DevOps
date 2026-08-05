@@ -14,14 +14,14 @@
 
 ## 👨‍💻 Professional Experience
 
-- 🌟 **IT Support Helpdesk Engineer (Linux System Admin Team)**  
+- 🌟 **Manager Smart Safe City Bahawalpur - IT/Helpdesk and System Admin**  
   Working at **Punjab Safe Cities Authority** since 2018.  
 - 🌟 **DevOps Engineer - Freelancer**  
-  Gaining expertise in tools like **Terraform, Docker, Jenkins, and more** with **Pinnacloud (A UK-Based Organization)**.  
+  Gaining expertise in tools like **Terraform, Docker, Jenkins, and more** with **Chimpanzee Solutions**.  
 
 🤝 Actively looking for new opportunities in **DevOps**!  
 
-📄 **[My Resume](https://drive.google.com/file/d/1_FUAvmTNBn2BTrATQNrWHdgch7d6bAM6/view?usp=sharing)**
+📄 **[My Resume](https://drive.google.com/file/d/1plqnbyTYRsppjZAcwBUCHSz3bMxSDhgu/view?usp=sharing)**
 
 📧 Reach me at **engsohail8826@gmail.com**
 
