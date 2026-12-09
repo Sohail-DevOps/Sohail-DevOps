@@ -1,4 +1,4 @@
-# Sohail Abbas [ Associate DevOps Engineer ]
+# Sohail Abbas [ DevOps Engineer ]
 ![DevOps Banner](https://github.com/Sohail-DevOps/Sohail-DevOps/blob/main/LinkedIN%20Banner%20DevOps.png)
 
 <h1 align="center">Hi 👋, I'm Sohail Abbas</h1>
