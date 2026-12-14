@@ -21,7 +21,7 @@
 
 🤝 Actively looking for new opportunities in **DevOps**!  
 
-📄 **[My Resume](https://drive.google.com/file/d/19hazdRrpi-5E7z-LCXHW_bwsoAn6eqRO/view?usp=sharing)**
+📄 **[My Resume](https://drive.google.com/file/d/1pwqFBLbf7-FDTw31UTaACtLMXHAYfpqJ/view?usp=sharing)**
 
 📧 Reach me at **engsohail8826@gmail.com**
 
