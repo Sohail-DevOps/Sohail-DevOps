@@ -2,13 +2,14 @@
 ![DevOps Banner](https://github.com/Sohail-DevOps/Sohail-DevOps/blob/main/LinkedIN%20Banner%20DevOps.png)
 
 <h1 align="center">Hi 👋, I'm Sohail Abbas</h1>
-<h3 align="center">An Enthusiast DevOps Engineer From Pakistan</h3>
+<h3 align="center">An Enthusiast Freelance DevOps Engineer From Pakistan</h3>
 
 <img align="right" alt="DevOps" width="400" src="https://github.com/Sohail-DevOps/Sohail-DevOps/blob/main/devops.png">
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=sohail-devops&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views Counter" />
 </p>
+
 - 👨‍💻 **All of my projects are available at ** [https://github.com/Sohail-DevOps]
 
 
@@ -21,8 +22,10 @@
 
 🤝 Actively looking for new opportunities in **DevOps**!  
 
-📄 **[My Resume](https://drive.google.com/file/d/1pwqFBLbf7-FDTw31UTaACtLMXHAYfpqJ/view?usp=sharing)**
-
+📄 **[My Resume]       (https://drive.google.com/file/d/1pwqFBLbf7-FDTw31UTaACtLMXHAYfpqJ/view?usp=sharing)**
+  
+👨‍💻 **[My UpWork Profile] ((https://www.upwork.com/freelancers/~01d0469eef4d86dad8))**
+ 
 📧 Reach me at **engsohail8826@gmail.com**
 
 ---
