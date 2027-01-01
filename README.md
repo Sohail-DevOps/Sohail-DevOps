@@ -22,7 +22,7 @@
 
 🤝 Actively looking for new opportunities in **DevOps**!  
 
-📄 **[My Resume]       (https://drive.google.com/file/d/1pwqFBLbf7-FDTw31UTaACtLMXHAYfpqJ/view?usp=sharing)**
+📄 **[My Resume]       (https://drive.google.com/file/d/1rxqmxgYHZ0NG5J5GPYOH16QlwWivoyIk/view?usp=sharing)**
   
 👨‍💻 **[My UpWork Profile] ((https://www.upwork.com/freelancers/~01d0469eef4d86dad8))**
  
